@@ -1,0 +1,42 @@
+# LED Interfacing with Switch Using LPC2148 (ARM7)
+
+## Aim
+To interface an LED and a push button switch with the LPC2148 ARM7 microcontroller and write an Embedded C program to control the LED based on the switch input.
+
+## Components Required
+- LPC2148 ARM7 Microcontroller
+- Push Button Switch
+- LED
+- Resistor
+- Connecting Wires
+
+## Pin Connections
+
+| Component | LPC2148 Pin |
+|---|---|
+| Push Button Switch | P0.4 |
+| LED | P0.8 |
+
+## Working Principle
+- The push button switch is connected to pin P0.4.
+- The LED is connected to pin P0.8.
+- The microcontroller continuously reads the switch status.
+- When the switch is pressed (HIGH), the LED turns ON.
+- When the switch is released (LOW), the LED turns OFF.
+
+## Software Used
+- Keil µVision
+- Embedded C
+- Proteus (for simulation)
+
+## Microcontroller
+ARM7 LPC2148
+
+## Result
+Successfully implemented LED interfacing with a push button switch using the LPC2148 ARM7 microcontroller.
+
+## Learning Outcomes
+- Understanding GPIO pin configuration.
+- Interfacing input and output devices.
+- Using IODIR, IOPIN, IOSET and IOCLR registers.
+- Understanding switch-based LED control.
